@@ -1,0 +1,236 @@
+{
+  "schema": "qpix_espn_pbp_raw_v1",
+  "date_et": "2026-12-12",
+  "created_utc": "2026-12-13T05:19:40.282911+00:00",
+  "source": "ESPN scoreboard and game summary JSON",
+  "final_games": 7,
+  "reconciled_games": 7,
+  "games": [
+    {
+      "espn_event_id": "401910090",
+      "game_date_et": "2026-12-12",
+      "status": "FINAL",
+      "home": {
+        "team_id": "29",
+        "alias": "MEM",
+        "points": 136
+      },
+      "away": {
+        "team_id": "15",
+        "alias": "MIL",
+        "points": 103
+      },
+      "events": 467,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 103,
+        "home": 136
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910090/summary.json",
+      "raw_plays": "games/401910090/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910090"
+    },
+    {
+      "espn_event_id": "401910091",
+      "game_date_et": "2026-12-12",
+      "status": "FINAL",
+      "home": {
+        "team_id": "27",
+        "alias": "WSH",
+        "points": 90
+      },
+      "away": {
+        "team_id": "30",
+        "alias": "CHA",
+        "points": 96
+      },
+      "events": 475,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 96,
+        "home": 90
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910091/summary.json",
+      "raw_plays": "games/401910091/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910091"
+    },
+    {
+      "espn_event_id": "401910092",
+      "game_date_et": "2026-12-12",
+      "status": "FINAL",
+      "home": {
+        "team_id": "20",
+        "alias": "PHI",
+        "points": 100
+      },
+      "away": {
+        "team_id": "19",
+        "alias": "ORL",
+        "points": 118
+      },
+      "events": 490,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 118,
+        "home": 100
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910092/summary.json",
+      "raw_plays": "games/401910092/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910092"
+    },
+    {
+      "espn_event_id": "401910093",
+      "game_date_et": "2026-12-12",
+      "status": "FINAL",
+      "home": {
+        "team_id": "5",
+        "alias": "CLE",
+        "points": 106
+      },
+      "away": {
+        "team_id": "9",
+        "alias": "GS",
+        "points": 116
+      },
+      "events": 471,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 116,
+        "home": 106
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910093/summary.json",
+      "raw_plays": "games/401910093/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910093"
+    },
+    {
+      "espn_event_id": "401910094",
+      "game_date_et": "2026-12-12",
+      "status": "FINAL",
+      "home": {
+        "team_id": "14",
+        "alias": "MIA",
+        "points": 104
+      },
+      "away": {
+        "team_id": "18",
+        "alias": "NY",
+        "points": 98
+      },
+      "events": 503,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 98,
+        "home": 104
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910094/summary.json",
+      "raw_plays": "games/401910094/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910094"
+    },
+    {
+      "espn_event_id": "401910095",
+      "game_date_et": "2026-12-12",
+      "status": "FINAL",
+      "home": {
+        "team_id": "21",
+        "alias": "PHX",
+        "points": 119
+      },
+      "away": {
+        "team_id": "16",
+        "alias": "MIN",
+        "points": 131
+      },
+      "events": 475,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 131,
+        "home": 119
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910095/summary.json",
+      "raw_plays": "games/401910095/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910095"
+    },
+    {
+      "espn_event_id": "401910096",
+      "game_date_et": "2026-12-12",
+      "status": "FINAL",
+      "home": {
+        "team_id": "26",
+        "alias": "UTAH",
+        "points": 123
+      },
+      "away": {
+        "team_id": "7",
+        "alias": "DEN",
+        "points": 137
+      },
+      "events": 498,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 137,
+        "home": 123
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910096/summary.json",
+      "raw_plays": "games/401910096/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910096"
+    }
+  ],
+  "errors": [],
+  "note": "Raw source only; no player-level C6/C11 or advanced ratings inferred."
+}
