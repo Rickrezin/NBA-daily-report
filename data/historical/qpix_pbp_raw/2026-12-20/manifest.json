@@ -1,0 +1,332 @@
+{
+  "schema": "qpix_espn_pbp_raw_v1",
+  "date_et": "2026-12-20",
+  "created_utc": "2026-12-21T21:47:04.077486+00:00",
+  "source": "ESPN scoreboard and game summary JSON",
+  "final_games": 10,
+  "reconciled_games": 10,
+  "games": [
+    {
+      "espn_event_id": "401910149",
+      "game_date_et": "2026-12-20",
+      "status": "FINAL",
+      "home": {
+        "team_id": "17",
+        "alias": "BKN",
+        "points": 105
+      },
+      "away": {
+        "team_id": "27",
+        "alias": "WSH",
+        "points": 102
+      },
+      "events": 502,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 102,
+        "home": 105
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910149/summary.json",
+      "raw_plays": "games/401910149/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910149"
+    },
+    {
+      "espn_event_id": "401910150",
+      "game_date_et": "2026-12-20",
+      "status": "FINAL",
+      "home": {
+        "team_id": "28",
+        "alias": "TOR",
+        "points": 108
+      },
+      "away": {
+        "team_id": "10",
+        "alias": "HOU",
+        "points": 106
+      },
+      "events": 507,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 106,
+        "home": 108
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910150/summary.json",
+      "raw_plays": "games/401910150/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910150"
+    },
+    {
+      "espn_event_id": "401910151",
+      "game_date_et": "2026-12-20",
+      "status": "FINAL",
+      "home": {
+        "team_id": "29",
+        "alias": "MEM",
+        "points": 96
+      },
+      "away": {
+        "team_id": "21",
+        "alias": "PHX",
+        "points": 105
+      },
+      "events": 485,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 105,
+        "home": 96
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910151/summary.json",
+      "raw_plays": "games/401910151/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910151"
+    },
+    {
+      "espn_event_id": "401910152",
+      "game_date_et": "2026-12-20",
+      "status": "FINAL",
+      "home": {
+        "team_id": "5",
+        "alias": "CLE",
+        "points": 119
+      },
+      "away": {
+        "team_id": "26",
+        "alias": "UTAH",
+        "points": 115
+      },
+      "events": 502,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 115,
+        "home": 119
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910152/summary.json",
+      "raw_plays": "games/401910152/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910152"
+    },
+    {
+      "espn_event_id": "401910153",
+      "game_date_et": "2026-12-20",
+      "status": "FINAL",
+      "home": {
+        "team_id": "14",
+        "alias": "MIA",
+        "points": 119
+      },
+      "away": {
+        "team_id": "23",
+        "alias": "SAC",
+        "points": 107
+      },
+      "events": 496,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 107,
+        "home": 119
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910153/summary.json",
+      "raw_plays": "games/401910153/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910153"
+    },
+    {
+      "espn_event_id": "401910154",
+      "game_date_et": "2026-12-20",
+      "status": "FINAL",
+      "home": {
+        "team_id": "1",
+        "alias": "ATL",
+        "points": 110
+      },
+      "away": {
+        "team_id": "25",
+        "alias": "OKC",
+        "points": 120
+      },
+      "events": 476,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 120,
+        "home": 110
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910154/summary.json",
+      "raw_plays": "games/401910154/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910154"
+    },
+    {
+      "espn_event_id": "401910155",
+      "game_date_et": "2026-12-20",
+      "status": "FINAL",
+      "home": {
+        "team_id": "3",
+        "alias": "NO",
+        "points": 96
+      },
+      "away": {
+        "team_id": "24",
+        "alias": "SA",
+        "points": 109
+      },
+      "events": 505,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 109,
+        "home": 96
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910155/summary.json",
+      "raw_plays": "games/401910155/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910155"
+    },
+    {
+      "espn_event_id": "401910156",
+      "game_date_et": "2026-12-20",
+      "status": "FINAL",
+      "home": {
+        "team_id": "2",
+        "alias": "BOS",
+        "points": 118
+      },
+      "away": {
+        "team_id": "8",
+        "alias": "DET",
+        "points": 115
+      },
+      "events": 506,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 115,
+        "home": 118
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910156/summary.json",
+      "raw_plays": "games/401910156/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910156"
+    },
+    {
+      "espn_event_id": "401910157",
+      "game_date_et": "2026-12-20",
+      "status": "FINAL",
+      "home": {
+        "team_id": "15",
+        "alias": "MIL",
+        "points": 101
+      },
+      "away": {
+        "team_id": "9",
+        "alias": "GS",
+        "points": 116
+      },
+      "events": 507,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 116,
+        "home": 101
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910157/summary.json",
+      "raw_plays": "games/401910157/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910157"
+    },
+    {
+      "espn_event_id": "401910158",
+      "game_date_et": "2026-12-20",
+      "status": "FINAL",
+      "home": {
+        "team_id": "12",
+        "alias": "LAC",
+        "points": 124
+      },
+      "away": {
+        "team_id": "11",
+        "alias": "IND",
+        "points": 132
+      },
+      "events": 483,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 132,
+        "home": 124
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910158/summary.json",
+      "raw_plays": "games/401910158/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910158"
+    }
+  ],
+  "errors": [],
+  "note": "Raw source only; no player-level C6/C11 or advanced ratings inferred."
+}
