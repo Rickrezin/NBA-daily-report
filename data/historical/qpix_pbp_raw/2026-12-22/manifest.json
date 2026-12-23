@@ -1,0 +1,108 @@
+{
+  "schema": "qpix_espn_pbp_raw_v1",
+  "date_et": "2026-12-22",
+  "created_utc": "2026-12-23T19:40:19.290522+00:00",
+  "source": "ESPN scoreboard and game summary JSON",
+  "final_games": 3,
+  "reconciled_games": 3,
+  "games": [
+    {
+      "espn_event_id": "401910169",
+      "game_date_et": "2026-12-22",
+      "status": "FINAL",
+      "home": {
+        "team_id": "27",
+        "alias": "WSH",
+        "points": 109
+      },
+      "away": {
+        "team_id": "28",
+        "alias": "TOR",
+        "points": 102
+      },
+      "events": 496,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 102,
+        "home": 109
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910169/summary.json",
+      "raw_plays": "games/401910169/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910169"
+    },
+    {
+      "espn_event_id": "401910170",
+      "game_date_et": "2026-12-22",
+      "status": "FINAL",
+      "home": {
+        "team_id": "25",
+        "alias": "OKC",
+        "points": 117
+      },
+      "away": {
+        "team_id": "8",
+        "alias": "DET",
+        "points": 127
+      },
+      "events": 444,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 127,
+        "home": 117
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910170/summary.json",
+      "raw_plays": "games/401910170/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910170"
+    },
+    {
+      "espn_event_id": "401910171",
+      "game_date_et": "2026-12-22",
+      "status": "FINAL",
+      "home": {
+        "team_id": "9",
+        "alias": "GS",
+        "points": 118
+      },
+      "away": {
+        "team_id": "6",
+        "alias": "DAL",
+        "points": 128
+      },
+      "events": 477,
+      "periods": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "terminal_score": {
+        "away": 128,
+        "home": 118
+      },
+      "terminal_score_matches": true,
+      "event_ids_unique": true,
+      "coverage": "FOUR_PERIOD_SCORE_RECONCILED",
+      "raw_summary": "games/401910171/summary.json",
+      "raw_plays": "games/401910171/plays.json",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910171"
+    }
+  ],
+  "errors": [],
+  "note": "Raw source only; no player-level C6/C11 or advanced ratings inferred."
+}
