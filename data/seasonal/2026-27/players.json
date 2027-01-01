@@ -2,7 +2,7 @@
   "schema_version": 1,
   "season": "2026-27",
   "season_start_et": "2026-10-20",
-  "through_date_et": "2026-12-30",
+  "through_date_et": "2026-12-31",
   "status": "PARTIAL_UNVERIFIED_SEASON_COVERAGE",
   "baseline_policy": {
     "current_game_excluded_from_pregame_average": true,
@@ -59,7 +59,8 @@
       "2026-12-27",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "source_audits": [
       {
